@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""生成 AI 健康测评问卷入口页的海报图。只需 Pillow，无需其它依赖。
+"""生成健康测评问卷入口页的海报图。只需 Pillow，无需其它依赖。
 
 用法:  python3 scripts/gen_assess_poster.py
 输出:  images/assess/assess-poster.jpg （1500x2300，即 750x1150rpx 的 2 倍图）
@@ -250,32 +250,25 @@ soft_blob(img, 420, 560, 300, 220, SAGE, alpha=110)
 
 # ==================== 顶部品牌 ====================
 center_text(draw, 112, '十六本草', F_BRAND, INK, spacing=10)
-center_text(draw, 205, 'AI HEALTH ASSESSMENT', F_BRAND_EN, FAINT, spacing=8)
+center_text(draw, 205, 'HEALTH ASSESSMENT', F_BRAND_EN, FAINT, spacing=8)
 
 # ==================== 主标题区 ====================
 # 徽章
-badge_txt = 'AI 智能健康评估'
+badge_txt = '健康调理评估'
 badge_w = int(text_w(draw, badge_txt, F_BADGE, 6) + 76)
 badge_x, badge_y, badge_h = CX - badge_w // 2, 330, 78
 draw.rounded_rectangle([badge_x, badge_y, badge_x + badge_w, badge_y + badge_h],
                        radius=badge_h // 2, fill=(249, 235, 233, 255), outline=(238, 210, 205), width=2)
 center_text(draw, badge_y + badge_h / 2, badge_txt, F_BADGE, BRICK, spacing=6)
 
-# 标题第一行：开启 + AI 高亮胶囊（整行作为一个整体居中）
+# 标题第一行：开启定制
 title_cy = 560
 _, y0o, _, y1o, w_open = str_bbox(F_TITLE, '开启')
-_, y0a, _, y1a, w_ai = str_bbox(F_TITLE, 'AI')
-ai_pad_x, ai_pad_y = 38, 24
-ai_w = int(w_ai + ai_pad_x * 2)
-line1_w = w_open + 34 + ai_w
+_, y0a, _, y1a, w_custom = str_bbox(F_TITLE, '定制')
+line1_w = w_open + 34 + w_custom
 x_open = CX - line1_w / 2
 draw_spaced(draw, x_open, title_cy - (y0o + y1o) / 2, '开启', F_TITLE, INK)
-ai_x = x_open + w_open + 34
-ai_y = title_cy - (y0a + y1a) / 2 - ai_pad_y
-ai_h = int(y1a - y0a + ai_pad_y * 2)
-draw.rounded_rectangle([ai_x, ai_y, ai_x + ai_w, ai_y + ai_h],
-                       radius=52, fill=(255, 252, 246, 255), outline=LINE_SOFT, width=3)
-draw_spaced(draw, ai_x + ai_pad_x, title_cy - (y0a + y1a) / 2, 'AI', F_TITLE, BRICK)
+draw_spaced(draw, x_open + w_open + 34, title_cy - (y0a + y1a) / 2, '定制', F_TITLE, BRICK)
 # 标题第二行
 center_text(draw, 726, '健康测评', F_TITLE, INK)
 

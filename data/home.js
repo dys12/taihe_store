@@ -6,7 +6,7 @@ const theme = require('./theme.js')
 const reviewAvatar = `linear-gradient(135deg,${theme.gradientStart},${theme.gradientEnd})`
 
 /* 导航栏右侧的描边胶囊按钮 */
-const navCta = '开始AI定制'
+const navCta = '开始定制'
 
 /* 首屏轮播：整屏大图，文案做在图里
    换图 = 把 images/hero/ 下的文件替换掉，文件名保持一致即可。

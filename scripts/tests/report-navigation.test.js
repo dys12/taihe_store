@@ -22,7 +22,7 @@ function loadPage(relativePath) {
   return { page, destinations, messages }
 }
 
-test('报告页开始AI定制与首页进入同一份新问卷，不再提示待开发', () => {
+test('报告页开始定制与首页进入同一份新问卷，不再提示待开发', () => {
   const home = loadPage('pages/index/index.js')
   const report = loadPage('pages/report/index.js')
   home.page.onAssess()

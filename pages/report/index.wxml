@@ -10,5 +10,5 @@
     <text>问卷流程：基本信息 → 生活习惯 → 健康目标 → 生成问卷。</text>
     <text>完成后可将问卷保存到本机，报告功能后续开放。</text>
   </view>
-  <view class="ph-btn" bindtap="onStart" hover-class="hover-scale">开始AI定制</view>
+  <view class="ph-btn" bindtap="onStart" hover-class="hover-scale">开始定制</view>
 </view>

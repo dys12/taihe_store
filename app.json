@@ -44,12 +44,6 @@
         "text": "购物车",
         "iconPath": "images/tab/cart.png",
         "selectedIconPath": "images/tab/cart-active.png"
-      },
-      {
-        "pagePath": "pages/mine/index",
-        "text": "我的",
-        "iconPath": "images/tab/mine.png",
-        "selectedIconPath": "images/tab/mine-active.png"
       }
     ]
   },

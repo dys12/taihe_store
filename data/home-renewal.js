@@ -6,7 +6,7 @@ module.exports = {
   canvasHeight: 1000,
   center: {
     brandTitle: '十六本草', dateLines: ['20XX', '20XX'],
-    titleLines: ['药食同源 ×', '营养素定制'], subtitle: 'AI定制调养方案',
+    titleLines: ['药食同源 ×', '营养素定制'], subtitle: '定制调养方案',
     image: '/images/home-renewal/package-landscape.jpg', imageAlt: '花草与青绿色山水插画',
     x: 30, y: 32, width: 40, height: 380, artHeight: 176
   },
