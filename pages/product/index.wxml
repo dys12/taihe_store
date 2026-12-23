@@ -1,0 +1,25 @@
+<view class="product-page">
+  <view class="tabs"><view wx:for="{{tabs}}" wx:key="id" class="tab {{activeTab === item.id ? 'active' : ''}}" data-id="{{item.id}}" bindtap="selectTab">{{item.name}}</view></view>
+  <view class="search"><text class="search-icon">⌕</text><input value="{{keyword}}" bindinput="onSearch" placeholder="搜索饮品、体质或标签" confirm-type="search" /><view class="cart-mini" bindtap="goCart">🛒<text wx:if="{{cartCount}}">{{cartCount}}</text></view></view>
+  <view class="catalog">
+    <scroll-view class="category-nav" scroll-y="true"><view wx:for="{{categories}}" wx:key="id" class="category {{activeCategory === item.id ? 'selected' : ''}}" data-id="{{item.id}}" bindtap="selectCategory"><text class="category-icon">{{item.icon}}</text><text>{{item.name}}</text></view></scroll-view>
+    <scroll-view class="product-scroll" scroll-y="true" scroll-into-view="{{scrollTarget}}" scroll-with-animation="true">
+      <view wx:for="{{sections}}" wx:key="id" id="section-{{item.id}}" class="product-section">
+        <view class="category-heading"><text class="heading-en">{{item.name}}</text></view>
+        <view class="product-list">
+          <view class="product-row" wx:for="{{item.items}}" wx:for-item="product" wx:key="id">
+            <view class="row-image-wrap"><image class="row-image" src="{{product.image}}" mode="aspectFill" /></view>
+            <view class="row-info">
+              <text class="row-name">{{product.name}}</text>
+              <product-tags tags="{{product.tags}}" />
+              <view class="row-price"><text class="price">¥{{product.price}}</text><text class="per">/盒</text></view>
+            </view>
+            <button class="add" data-id="{{product.id}}" bindtap="addToCart">+</button>
+          </view>
+        </view>
+      </view>
+      <view class="empty" wx:if="{{!sections.length}}"><text>没有找到相关商品</text><text>换个关键词试试看</text></view>
+    </scroll-view>
+  </view>
+  <view class="safe-bottom"></view>
+</view>

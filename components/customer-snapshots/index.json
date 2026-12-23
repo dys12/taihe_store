@@ -1,0 +1,6 @@
+{
+  "component": true,
+  "usingComponents": {
+    "customer-snapshot-card": "/components/customer-snapshot-card/index"
+  }
+}

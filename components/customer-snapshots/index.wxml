@@ -1,0 +1,21 @@
+<view class="snapshots">
+  <view wx:if="{{content.backgroundImage}}" class="snapshots-decoration" aria-hidden="true">
+    <image class="snapshots-botanical" src="{{content.backgroundImage}}" mode="aspectFill"></image>
+    <view class="snapshots-botanical-fade"></view>
+  </view>
+  <view class="snapshots-heading">
+    <text wx:for="{{content.headingLines}}" wx:key="*this" class="snapshots-heading-line">{{item}}</text>
+    <text class="snapshots-subtitle">{{content.subtitle}}</text>
+  </view>
+  <swiper wx:if="{{content.cases.length}}" class="snapshots-swiper" previous-margin="30rpx" next-margin="30rpx" circular>
+    <swiper-item wx:for="{{content.cases}}" wx:key="id">
+      <view class="snapshots-slide">
+        <customer-snapshot-card content="{{item}}" plan-title="{{content.planTitle}}" icons="{{content.icons}}"></customer-snapshot-card>
+      </view>
+    </swiper-item>
+  </swiper>
+  <view wx:if="{{content.hint}}" class="snapshots-hint">
+    <text class="snapshots-hint-arrow" aria-hidden="true">‹‹</text>
+    <text>{{content.hint}}</text>
+  </view>
+</view>

@@ -1,0 +1,95 @@
+{
+  "source": "6a533b0c4bbb782107326185716e726b.jpg",
+  "sourceSize": [
+    853,
+    1844
+  ],
+  "method": "Original screenshot pixel crops; JPEG quality 89, optimized, no resizing or generated artwork.",
+  "cropConvention": "[left, top, right, bottom), source pixels",
+  "assets": [
+    {
+      "file": "constitution.jpg",
+      "crop": [
+        105,
+        448,
+        348,
+        654
+      ],
+      "size": [
+        243,
+        206
+      ],
+      "bytes": 5328
+    },
+    {
+      "file": "oxidation.jpg",
+      "crop": [
+        552,
+        511,
+        760,
+        699
+      ],
+      "size": [
+        208,
+        188
+      ],
+      "bytes": 4940
+    },
+    {
+      "file": "balance.jpg",
+      "crop": [
+        22,
+        853,
+        232,
+        1029
+      ],
+      "size": [
+        210,
+        176
+      ],
+      "bytes": 6146
+    },
+    {
+      "file": "immunity.jpg",
+      "crop": [
+        625,
+        990,
+        818,
+        1172
+      ],
+      "size": [
+        193,
+        182
+      ],
+      "bytes": 5430
+    },
+    {
+      "file": "organs.jpg",
+      "crop": [
+        314,
+        1260,
+        525,
+        1440
+      ],
+      "size": [
+        211,
+        180
+      ],
+      "bytes": 6778
+    },
+    {
+      "file": "package-landscape.jpg",
+      "crop": [
+        258,
+        1034,
+        598,
+        1220
+      ],
+      "size": [
+        340,
+        186
+      ],
+      "bytes": 12898
+    }
+  ]
+}

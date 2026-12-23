@@ -1,0 +1,7 @@
+{
+  "component": true,
+  "usingComponents": {
+    "renewal-feature": "/components/renewal-feature/index",
+    "renewal-package": "/components/renewal-package/index"
+  }
+}

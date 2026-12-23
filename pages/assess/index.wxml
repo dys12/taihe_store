@@ -1,0 +1,15 @@
+<view class="transition-page">
+  <view class="transition-stages">
+    <assessment-stages stages="{{stages}}" active-index="{{activeIndex}}" accent-color="{{accentColor}}" />
+  </view>
+  <text wx:if="{{ready}}" class="entering-text">{{labels.entering}}{{stageTitle}}…</text>
+  <view class="transition-artwork">
+    <image class="artwork-image" src="{{image}}" mode="widthFix" />
+    <view class="artwork-fade"></view>
+  </view>
+  <view wx:if="{{!ready}}" class="completion-card">
+    <text wx:if="{{previousComplete}}" class="completion-title">{{completionTitle}}</text>
+    <text class="completion-description">{{pendingDescription}}</text>
+    <button wx:if="{{reviewStageId}}" class="review-button" style="background: {{accentColor}};" bindtap="onReview">{{reviewLabel}}</button>
+  </view>
+</view>

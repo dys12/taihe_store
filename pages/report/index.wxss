@@ -1,0 +1,44 @@
+.report-heading {
+  position: absolute;
+  top: 64rpx;
+  left: 48rpx;
+  color: #1F1F1F;
+  font-size: 58rpx;
+  font-weight: 700;
+  letter-spacing: 4rpx;
+}
+
+.report-tabs {
+  position: absolute;
+  top: 150rpx;
+  left: -8rpx;
+  width: 440rpx;
+  display: flex;
+  height: 68rpx;
+}
+
+.report-tab {
+  position: relative;
+  width: 220rpx;
+  color: #8B8B8B;
+  font-size: 27rpx;
+  font-weight: 500;
+  line-height: 56rpx;
+  text-align: center;
+}
+
+.report-tab.active {
+  color: #1F1F1F;
+  font-weight: 700;
+}
+
+.report-tab.active::after {
+  content: '';
+  position: absolute;
+  left: 40rpx;
+  bottom: 0;
+  width: 140rpx;
+  height: 9rpx;
+  border-radius: 8rpx;
+  background: var(--brand-primary);
+}

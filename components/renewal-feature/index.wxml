@@ -1,0 +1,5 @@
+<view class="feature">
+  <image wx:if="{{content.image}}" class="feature-image" style="height: {{content.imageHeight}}rpx;" src="{{content.image}}" mode="aspectFit" aria-label="{{content.imageAlt || content.title}}"></image>
+  <text class="feature-title">{{content.title}}</text>
+  <text class="feature-subtitle">{{content.subtitle}}</text>
+</view>

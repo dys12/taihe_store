@@ -1,0 +1,5 @@
+<view wx:if="{{tags.length}}" class="product-tags">
+  <view wx:for="{{tags}}" wx:key="id" class="product-tag" aria-label="{{item.label}}：{{item.value}}">
+    <text class="tag-value">{{item.value}}</text>
+  </view>
+</view>

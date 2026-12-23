@@ -1,0 +1,247 @@
+{
+  "sources": [
+    {
+      "file": "6ae07df4f1b16eb940956f6dc37b1c3a.jpg",
+      "size": [
+        941,
+        1672
+      ]
+    },
+    {
+      "file": "25a904a4ac82bd1cc1592abddcb2ca5e.jpg",
+      "size": [
+        853,
+        1844
+      ]
+    }
+  ],
+  "method": "Original screenshot pixel crops; JPEG quality 89, optimized, no resizing or generated artwork.",
+  "cropConvention": "[left, top, right, bottom), source pixels",
+  "assets": [
+    {
+      "file": "avatar-leaf.jpg",
+      "source": "6ae07df4f1b16eb940956f6dc37b1c3a.jpg",
+      "crop": [
+        103,
+        441,
+        257,
+        592
+      ],
+      "size": [
+        154,
+        151
+      ],
+      "bytes": 3531
+    },
+    {
+      "file": "male-ginseng.jpg",
+      "source": "25a904a4ac82bd1cc1592abddcb2ca5e.jpg",
+      "crop": [
+        78,
+        925,
+        236,
+        1080
+      ],
+      "size": [
+        158,
+        155
+      ],
+      "bytes": 9466
+    },
+    {
+      "file": "male-tonic.jpg",
+      "source": "25a904a4ac82bd1cc1592abddcb2ca5e.jpg",
+      "crop": [
+        78,
+        1108,
+        236,
+        1265
+      ],
+      "size": [
+        158,
+        157
+      ],
+      "bytes": 7653
+    },
+    {
+      "file": "male-vitamin-c.jpg",
+      "source": "25a904a4ac82bd1cc1592abddcb2ca5e.jpg",
+      "crop": [
+        78,
+        1291,
+        236,
+        1448
+      ],
+      "size": [
+        158,
+        157
+      ],
+      "bytes": 8109
+    },
+    {
+      "file": "male-footbath.jpg",
+      "source": "25a904a4ac82bd1cc1592abddcb2ca5e.jpg",
+      "crop": [
+        78,
+        1474,
+        236,
+        1633
+      ],
+      "size": [
+        158,
+        159
+      ],
+      "bytes": 9394
+    },
+    {
+      "file": "female-rose.jpg",
+      "source": "6ae07df4f1b16eb940956f6dc37b1c3a.jpg",
+      "crop": [
+        116,
+        861,
+        262,
+        1009
+      ],
+      "size": [
+        146,
+        148
+      ],
+      "bytes": 7676
+    },
+    {
+      "file": "female-cranberry.jpg",
+      "source": "6ae07df4f1b16eb940956f6dc37b1c3a.jpg",
+      "crop": [
+        116,
+        1027,
+        262,
+        1178
+      ],
+      "size": [
+        146,
+        151
+      ],
+      "bytes": 7725
+    },
+    {
+      "file": "female-vitamin-e.jpg",
+      "source": "6ae07df4f1b16eb940956f6dc37b1c3a.jpg",
+      "crop": [
+        116,
+        1201,
+        262,
+        1350
+      ],
+      "size": [
+        146,
+        149
+      ],
+      "bytes": 7504
+    },
+    {
+      "file": "female-footbath.jpg",
+      "source": "6ae07df4f1b16eb940956f6dc37b1c3a.jpg",
+      "crop": [
+        116,
+        1367,
+        262,
+        1512
+      ],
+      "size": [
+        146,
+        145
+      ],
+      "bytes": 8026
+    },
+    {
+      "file": "icon-leaf.jpg",
+      "source": "6ae07df4f1b16eb940956f6dc37b1c3a.jpg",
+      "crop": [
+        422,
+        763,
+        494,
+        834
+      ],
+      "size": [
+        72,
+        71
+      ],
+      "bytes": 1473
+    },
+    {
+      "file": "icon-balance.jpg",
+      "source": "6ae07df4f1b16eb940956f6dc37b1c3a.jpg",
+      "crop": [
+        510,
+        763,
+        580,
+        833
+      ],
+      "size": [
+        70,
+        70
+      ],
+      "bytes": 1908
+    },
+    {
+      "file": "icon-fire.jpg",
+      "source": "6ae07df4f1b16eb940956f6dc37b1c3a.jpg",
+      "crop": [
+        596,
+        763,
+        668,
+        834
+      ],
+      "size": [
+        72,
+        71
+      ],
+      "bytes": 1725
+    },
+    {
+      "file": "icon-shield.jpg",
+      "source": "6ae07df4f1b16eb940956f6dc37b1c3a.jpg",
+      "crop": [
+        683,
+        763,
+        755,
+        834
+      ],
+      "size": [
+        72,
+        71
+      ],
+      "bytes": 1868
+    },
+    {
+      "file": "icon-heart.jpg",
+      "source": "6ae07df4f1b16eb940956f6dc37b1c3a.jpg",
+      "crop": [
+        773,
+        763,
+        844,
+        834
+      ],
+      "size": [
+        71,
+        71
+      ],
+      "bytes": 1854
+    },
+    {
+      "file": "header-botanical.jpg",
+      "source": "25a904a4ac82bd1cc1592abddcb2ca5e.jpg",
+      "crop": [
+        478,
+        198,
+        853,
+        468
+      ],
+      "size": [
+        375,
+        270
+      ],
+      "bytes": 21396
+    }
+  ]
+}

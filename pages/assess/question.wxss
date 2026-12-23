@@ -1,0 +1,8 @@
+page { background: #fff; }
+.question-page { min-height: 100vh; padding: 48rpx 36rpx 60rpx; box-sizing: border-box; }
+.submission-receipt { padding: 150rpx 35rpx 80rpx; text-align: center; }
+.receipt-check { display: block; width: 108rpx; height: 108rpx; margin: 0 auto 44rpx; border-radius: 50%; background: var(--brand-soft); color: var(--assessment-accent); font-size: 60rpx; line-height: 108rpx; }
+.receipt-title { display: block; color: #111; font-size: 40rpx; font-weight: 700; }
+.receipt-description { display: block; margin: 32rpx auto 70rpx; color: #888; font-size: 27rpx; line-height: 1.8; }
+.receipt-review { width: 364rpx; padding: 0; border: 0; border-radius: 48rpx; background: var(--assessment-accent); color: #fff; font-size: 28rpx; line-height: 88rpx; }
+.receipt-review::after { border: 0; }

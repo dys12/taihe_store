@@ -1,0 +1,14 @@
+<view class="ph">
+  <text class="report-heading">评估报告</text>
+  <view class="report-tabs">
+    <view class="report-tab {{activeTab === 'mine' ? 'active' : ''}}" data-tab="mine" bindtap="onTabChange">我的报告</view>
+    <view class="report-tab {{activeTab === 'friends' ? 'active' : ''}}" data-tab="friends" bindtap="onTabChange">好友报告</view>
+  </view>
+  <text class="ph-emoji">📋</text>
+  <text class="ph-title">我的营养报告</text>
+  <view class="ph-desc">
+    <text>问卷流程：基本信息 → 生活习惯 → 健康目标 → 生成问卷。</text>
+    <text>完成后可将问卷保存到本机，报告功能后续开放。</text>
+  </view>
+  <view class="ph-btn" bindtap="onStart" hover-class="hover-scale">开始AI定制</view>
+</view>

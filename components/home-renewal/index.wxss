@@ -1,0 +1,69 @@
+@import "../../styles/theme.wxss";
+
+:host {
+  display: block;
+}
+
+.renewal {
+  padding-top: 62rpx;
+  background: #FFFFFF;
+}
+
+.renewal-head {
+  position: relative;
+  padding: 0 40rpx 0 68rpx;
+}
+
+.renewal-bar {
+  position: absolute;
+  left: 0;
+  top: 5rpx;
+  width: 10rpx;
+  height: 60rpx;
+  border-radius: 0 8rpx 8rpx 0;
+  background: var(--brand-primary);
+}
+
+.renewal-heading {
+  display: block;
+  color: #171717;
+  font-size: 58rpx;
+  font-weight: 800;
+  letter-spacing: -1rpx;
+  line-height: 1.14;
+}
+
+.renewal-subtitle {
+  display: block;
+  margin-top: 18rpx;
+  color: #555854;
+  font-size: 28rpx;
+  letter-spacing: 0.5rpx;
+  line-height: 1.5;
+}
+
+.renewal-line {
+  height: 2rpx;
+  margin: 32rpx 48rpx 0;
+  background: #EFEFEF;
+}
+
+.renewal-canvas {
+  position: relative;
+  width: 100%;
+  margin-top: 22rpx;
+}
+
+.renewal-center,
+.renewal-item {
+  position: absolute;
+  box-sizing: border-box;
+}
+
+.renewal-center {
+  z-index: 1;
+}
+
+.renewal-item {
+  z-index: 2;
+}

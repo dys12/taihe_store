@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "十六本草",
+  "navigationBarBackgroundColor": "#FFFFFF",
+  "navigationBarTextStyle": "black",
+  "backgroundColor": "#FFFFFF",
+  "usingComponents": { "assessment-stages": "/components/assessment-stages/index" }
+}

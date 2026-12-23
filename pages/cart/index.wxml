@@ -1,0 +1,21 @@
+<view class="cart-page">
+  <view class="cart-head"><view><text class="title">购物车</text></view><text class="count" wx:if="{{itemCount}}">{{itemCount}} 件</text></view>
+  <view class="cart-list" wx:if="{{cart.length}}">
+    <view class="cart-row" wx:for="{{cart}}" wx:key="id">
+      <view class="check {{item.checked ? 'checked' : ''}}" data-id="{{item.id}}" bindtap="toggleItem">{{item.checked ? '✓' : ''}}</view>
+      <image class="thumb" src="{{item.image}}" mode="aspectFill" />
+      <view class="row-main">
+        <text class="row-name">{{item.name}}</text>
+        <product-tags tags="{{item.tags}}" />
+        <view class="row-bottom">
+          <text class="row-price">¥{{item.price}}</text>
+          <view class="qty"><text data-id="{{item.id}}" data-step="-1" bindtap="changeQty">−</text><text>{{item.qty}}</text><text data-id="{{item.id}}" data-step="1" bindtap="changeQty">+</text></view>
+        </view>
+      </view>
+      <text class="delete" data-id="{{item.id}}" bindtap="remove">删除</text>
+    </view>
+  </view>
+  <view class="empty" wx:else><text class="empty-icon">🛍</text><text class="empty-title">购物车还是空的</text><text class="empty-sub">挑一盒喜欢的茶饮，开启今天的好状态</text><button class="go-product" bindtap="goProduct">去逛逛</button></view>
+  <view class="checkout" wx:if="{{cart.length}}"><view class="select-all" bindtap="toggleAll"><view class="check {{allChecked ? 'checked' : ''}}">{{allChecked ? '✓' : ''}}</view><text>全选</text></view><view class="summary"><text>合计 </text><text class="sum">¥{{total}}</text></view><button bindtap="checkout">{{checkoutLabel}}</button></view>
+  <view class="safe-bottom"></view>
+</view>

@@ -1,0 +1,7 @@
+<view class="progress-row">
+  <button wx:if="{{canGoBack}}" class="previous-button" bindtap="onPrevious">{{previousLabel}}</button>
+  <view class="progress-track" aria-role="progressbar" aria-label="{{label}} {{value}}%">
+    <view class="progress-fill" style="width: {{value}}%; background: {{accentColor}};"></view>
+  </view>
+  <text wx:if="{{showPercentage}}" class="progress-percentage">{{percentageText}}</text>
+</view>

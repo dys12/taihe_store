@@ -1,0 +1,73 @@
+:host {
+  display: block;
+  height: 100%;
+}
+
+.package {
+  position: relative;
+  height: 100%;
+  overflow: hidden;
+  box-sizing: border-box;
+  background: #FDFDFA;
+  box-shadow: 0 9rpx 30rpx rgba(48, 69, 43, 0.09), 5rpx 3rpx 0 rgba(241, 242, 237, 0.7);
+}
+
+.package-copy {
+  position: relative;
+  z-index: 1;
+  padding: 20rpx 22rpx 0;
+}
+
+.package-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.package-brand {
+  color: #272E26;
+  font-size: 22rpx;
+  font-weight: 600;
+  letter-spacing: 1rpx;
+  line-height: 1.4;
+}
+
+.package-date {
+  padding: 3rpx 5rpx;
+  border: 1rpx solid #E5E6DD;
+  border-radius: 5rpx;
+  color: #9CA093;
+  font-size: 10rpx;
+  line-height: 1.05;
+}
+
+.package-date text,
+.package-title text {
+  display: block;
+}
+
+.package-title {
+  margin-top: 26rpx;
+  color: #174B38;
+  font-family: "Songti SC", "SimSun", serif;
+  font-size: 38rpx;
+  font-weight: 600;
+  letter-spacing: 1rpx;
+  line-height: 1.35;
+}
+
+.package-subtitle {
+  display: block;
+  margin-top: 8rpx;
+  color: #969C91;
+  font-size: 21rpx;
+  line-height: 1.4;
+}
+
+.package-art {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+}

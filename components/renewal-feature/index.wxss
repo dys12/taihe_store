@@ -1,0 +1,32 @@
+:host {
+  display: block;
+}
+
+.feature {
+  width: 100%;
+  text-align: center;
+}
+
+.feature-image {
+  display: block;
+  width: 100%;
+}
+
+.feature-title {
+  display: block;
+  margin-top: 5rpx;
+  color: #222622;
+  font-size: 30rpx;
+  font-weight: 600;
+  line-height: 1.45;
+  white-space: nowrap;
+}
+
+.feature-subtitle {
+  display: block;
+  margin-top: 6rpx;
+  color: #949992;
+  font-size: 22rpx;
+  line-height: 1.5;
+  white-space: nowrap;
+}

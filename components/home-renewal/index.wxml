@@ -1,0 +1,16 @@
+<view class="renewal">
+  <view class="renewal-head">
+    <view class="renewal-bar"></view>
+    <text class="renewal-heading">{{content.heading}}</text>
+    <text class="renewal-subtitle">{{content.subtitle}}</text>
+  </view>
+  <view class="renewal-line"></view>
+  <view class="renewal-canvas" style="height: {{content.canvasHeight}}rpx;">
+    <view class="renewal-center" style="left: {{content.center.x}}%; top: {{content.center.y}}%; width: {{content.center.width}}%; height: {{content.center.height}}rpx;">
+      <renewal-package content="{{content.center}}"></renewal-package>
+    </view>
+    <view wx:for="{{content.features}}" wx:key="id" class="renewal-item" style="left: {{item.x}}%; top: {{item.y}}%; width: {{item.width}}%;">
+      <renewal-feature content="{{item}}"></renewal-feature>
+    </view>
+  </view>
+</view>

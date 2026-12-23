@@ -1,0 +1,59 @@
+<view wx:if="{{question}}" class="question {{question.type === 'multiple' ? 'is-multiple' : ''}}" style="--assessment-accent: {{accentColor}};">
+  <text class="question-title">{{question.title}}</text>
+  <text wx:if="{{question.hint}}" class="question-hint">{{question.hint}}</text>
+  <view wx:if="{{question.type === 'choice' || question.type === 'multiple'}}" class="choice-options {{question.layout}}">
+    <button wx:for="{{question.options}}" wx:key="value"
+      class="choice-option {{item.selected ? 'is-selected' : ''}}"
+      data-value="{{item.value}}" bindtap="onSelect" hover-class="option-hover"
+      aria-label="{{item.label}}{{item.selected ? '，已选择' : ''}}">
+      <view wx:if="{{question.layout === 'icon-grid'}}" class="option-visual">
+        <image class="choice-image" src="{{item.image}}" mode="aspectFit" />
+        <text wx:if="{{item.selected}}" class="grid-check">✓</text>
+      </view>
+      <image wx:elif="{{item.image}}" class="choice-image" src="{{item.image}}" mode="aspectFit" />
+      <text wx:if="{{item.symbol}}" class="choice-symbol">{{item.symbol}}</text>
+      <text class="choice-label">{{item.label}}</text>
+      <text wx:if="{{item.selected && question.layout !== 'icon-grid'}}" class="choice-check">✓</text>
+    </button>
+  </view>
+  <view wx:elif="{{question.type === 'number'}}" class="number-question">
+    <view class="number-field">
+      <input class="number-input" type="digit" maxlength="{{question.maxLength}}" value="{{value}}"
+        placeholder="{{question.placeholder}}" placeholder-class="number-placeholder" bindinput="onInput"
+        bindconfirm="onConfirm" confirm-type="next" aria-label="{{question.title}}，单位{{question.unit}}" />
+      <text class="number-unit">{{question.unit}}</text>
+    </view>
+    <button class="next-button" bindtap="onConfirm" hover-class="option-hover">{{confirmLabel}}</button>
+  </view>
+  <view wx:elif="{{question.type === 'text'}}" class="text-question">
+    <view class="package-preview">
+      <image wx:if="{{question.packaging.image}}" class="package-background" src="{{question.packaging.image}}" mode="aspectFit" />
+      <view class="package-content">
+        <text class="package-brand">{{question.packaging.brandTitle}}</text>
+        <text class="package-greeting">{{question.packaging.greeting}}</text>
+        <input class="package-name" type="text" maxlength="{{question.maxLength}}" value="{{value}}"
+          placeholder="{{question.placeholder}}" placeholder-class="package-placeholder" bindinput="onInput"
+          bindconfirm="onConfirm" confirm-type="done" disabled="{{submitting}}" aria-label="{{question.placeholder}}" />
+        <view class="package-decoration" aria-hidden="true"><view></view><view></view><view></view></view>
+        <text class="package-caption">{{question.packaging.caption}}</text>
+      </view>
+    </view>
+    <view class="submission-footer">
+      <text wx:if="{{notice}}" class="selection-notice" aria-live="polite">{{notice}}</text>
+      <button class="next-button submit-button" bindtap="onConfirm" loading="{{submitting}}"
+        disabled="{{submitting || !answerValid}}">{{confirmLabel}}</button>
+    </view>
+  </view>
+  <view wx:if="{{question.reference}}" class="question-reference">
+    <text wx:for="{{question.reference.lines}}" wx:key="*this" class="reference-line">{{item}}</text>
+    <image wx:if="{{question.reference.image}}" class="reference-image" src="{{question.reference.image}}" mode="aspectFit" />
+  </view>
+  <view wx:if="{{question.type === 'multiple'}}" class="selection-footer">
+    <text wx:if="{{notice}}" class="selection-notice" aria-live="polite">{{notice}}</text>
+    <view class="selection-actions">
+      <text class="selection-count">{{question.selectionLabel || '已选择'}} {{selectedCount}}<text wx:if="{{question.maxSelections}}"> / {{question.maxSelections}}</text><text wx:else> 项</text></text>
+      <button class="selection-next" bindtap="onConfirm" loading="{{submitting}}"
+        disabled="{{submitting || selectedCount < (question.minSelections || 1)}}">{{confirmLabel}}</button>
+    </view>
+  </view>
+</view>

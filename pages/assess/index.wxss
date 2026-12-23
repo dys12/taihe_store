@@ -1,0 +1,12 @@
+page { background: #fff; }
+.transition-page { position: relative; min-height: 100vh; overflow: hidden; background: linear-gradient(#f3f3f3 0%, #fff 27%); }
+.transition-stages { position: absolute; z-index: 3; top: 30%; left: 28rpx; right: 28rpx; }
+.entering-text { position: absolute; z-index: 3; top: calc(30% + 124rpx); left: 0; width: 100%; color: #aaa; font-size: 23rpx; text-align: center; }
+.transition-artwork { position: absolute; left: 0; right: 0; bottom: 0; height: 52%; overflow: hidden; }
+.artwork-image { position: absolute; bottom: 0; display: block; width: 100%; }
+.artwork-fade { position: absolute; top: 0; right: 0; left: 0; height: 160rpx; background: linear-gradient(#fff, rgba(255,255,255,0)); }
+.completion-card { position: absolute; z-index: 4; top: 43%; left: 40rpx; right: 40rpx; padding: 32rpx; border-radius: 24rpx; background: rgba(255,255,255,.95); text-align: center; }
+.completion-title { display: block; color: #222; font-size: 34rpx; font-weight: 700; }
+.completion-description { display: block; margin-top: 16rpx; color: #888; font-size: 25rpx; }
+.review-button { width: 330rpx; height: 82rpx; margin: 30rpx auto 0; padding: 0; border: 0; border-radius: 44rpx; color: #fff; font-size: 28rpx; line-height: 82rpx; }
+.review-button::after { border: 0; }

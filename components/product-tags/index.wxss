@@ -1,0 +1,4 @@
+:host { display: block; min-width: 0; max-width: 100%; }
+.product-tags { display: flex; flex-direction: row; flex-wrap: wrap; align-items: flex-start; gap: 8rpx; min-width: 0; margin-top: 14rpx; }
+.product-tag { box-sizing: border-box; max-width: 100%; padding: 5rpx 12rpx; border-radius: 18rpx; background: #f1f1f1; font-size: 20rpx; line-height: 1.5; white-space: normal; word-break: break-all; overflow-wrap: anywhere; }
+.tag-value { color: #777; }

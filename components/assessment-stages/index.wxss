@@ -1,0 +1,11 @@
+@import "../../styles/theme.wxss";
+
+:host { display: block; }
+.stages { position: relative; display: flex; width: 100%; }
+.stage-line { position: absolute; top: 18rpx; height: 1rpx; background: #222; }
+.active-marker { position: absolute; z-index: 2; top: 0; width: 36rpx; height: 36rpx; border-radius: 50%; transform: translateX(-50%); box-shadow: 0 0 0 6rpx var(--brand-shadow); transition: left 560ms cubic-bezier(.22,.68,.18,1); }
+.stage-item { position: relative; z-index: 3; display: flex; flex: 1; min-width: 0; flex-direction: column; align-items: center; }
+.stage-number { display: block; width: 36rpx; height: 36rpx; border-radius: 50%; background: #fff; color: #222; font-size: 25rpx; line-height: 36rpx; text-align: center; }
+.stage-label { display: block; margin-top: 28rpx; color: #999; font-size: 28rpx; white-space: nowrap; }
+.is-active .stage-number { background: transparent; color: #fff; }
+.is-active .stage-label { color: #111; font-size: 31rpx; font-weight: 700; }

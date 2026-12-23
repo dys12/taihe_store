@@ -1,0 +1,9 @@
+{
+  "navigationStyle": "custom",
+  "backgroundColor": "#FFFFFF",
+  "backgroundTextStyle": "dark",
+  "usingComponents": {
+    "home-renewal": "/components/home-renewal/index",
+    "customer-snapshots": "/components/customer-snapshots/index"
+  }
+}

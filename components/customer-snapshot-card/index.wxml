@@ -1,0 +1,31 @@
+<view class="snapshot-card">
+  <view class="snapshot-profile">
+    <image class="snapshot-avatar" src="{{content.avatar}}" mode="aspectFill" aria-label="{{content.avatarAlt || content.name}}"></image>
+    <view class="snapshot-identity">
+      <text class="snapshot-name">{{content.name}}</text>
+      <text class="snapshot-meta">{{content.meta}}</text>
+    </view>
+  </view>
+  <view class="snapshot-symptoms">
+    <view wx:for="{{content.symptoms}}" wx:key="*this" class="snapshot-symptom">{{item}}</view>
+  </view>
+  <view class="snapshot-plan">
+    <text class="snapshot-plan-title">{{planTitle}}</text>
+    <view class="snapshot-plan-icons">
+      <image wx:for="{{icons}}" wx:key="id" class="snapshot-plan-icon" src="{{item.image}}" mode="aspectFit" aria-label="{{item.alt}}"></image>
+    </view>
+  </view>
+  <view class="snapshot-products">
+    <view wx:for="{{content.items}}" wx:key="id" class="snapshot-product">
+      <image class="snapshot-product-image" src="{{item.image}}" mode="aspectFill" aria-label="{{item.imageAlt || item.name}}"></image>
+      <view class="snapshot-product-copy">
+        <text class="snapshot-product-name">{{item.name}}</text>
+        <text class="snapshot-product-sub">{{item.sub}}</text>
+        <view class="snapshot-product-tags">
+          <text wx:for="{{item.tags}}" wx:for-item="tag" wx:key="*this" class="snapshot-product-tag">{{tag}}</text>
+        </view>
+      </view>
+      <view class="snapshot-product-chevron" aria-hidden="true"></view>
+    </view>
+  </view>
+</view>

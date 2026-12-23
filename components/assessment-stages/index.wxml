@@ -1,0 +1,8 @@
+<view wx:if="{{stages.length}}" class="stages" aria-label="当前阶段：{{stages[activeIndex].title}}">
+  <view class="stage-line" style="left: {{50 / stages.length}}%; right: {{50 / stages.length}}%;"></view>
+  <view class="active-marker" style="left: {{(activeIndex + 0.5) * 100 / stages.length}}%; background: {{accentColor}};"></view>
+  <view wx:for="{{stages}}" wx:key="id" wx:for-index="stageIndex" class="stage-item {{stageIndex === activeIndex ? 'is-active' : ''}}">
+    <text class="stage-number">{{stageIndex + 1}}</text>
+    <text class="stage-label">{{item.title}}</text>
+  </view>
+</view>

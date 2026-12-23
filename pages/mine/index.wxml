@@ -1,0 +1,13 @@
+<view class="mine-page">
+  <view class="profile">
+    <view class="avatar"><text>草</text><view class="qr-dot">⌗</view></view>
+    <view class="profile-main"><view class="name-line"><text class="name">十六本草_24SfWn</text><text class="level">♡ Lv.0</text></view><text class="profile-sub">完善信息 <text>赚100橘币</text></text></view>
+    <view class="member"><text class="coin">●</text><text class="coin-num">0</text><text class="arrow">›</text><text class="member-label">会员中心 ›</text></view>
+  </view>
+  <view class="invite-card" bindtap="onInvite"><view class="invite-copy"><text class="invite-title">每邀1位好友</text><text class="invite-title">赚55元现金</text><text class="invite-desc">多邀多得 点击查看详情</text></view><view class="coupon coupon-a">5<text>元</text><text class="coupon-sub">微信立减</text></view><view class="coupon coupon-b">50<text>元</text><text class="coupon-sub">微信打款</text></view><view class="invite-stats"><view><text>成功邀请</text><text class="stat-value">0</text></view><view><text>累计兑换</text><text class="stat-value">¥0</text></view><view><text>去兑换 ›</text><text class="stat-value">¥0</text></view><button>立即邀请</button></view></view>
+  <view class="quick-links"><view wx:for="{{quickLinks}}" wx:key="id" class="quick-link" data-title="{{item.title}}" bindtap="onQuick"><view class="quick-icon {{item.icon}}"><text>{{item.symbol}}</text></view><text>{{item.title}}</text></view></view>
+  <view class="mine-banner" bindtap="onReview"><view><text class="banner-title">评价有礼</text><text class="banner-sub">真实评价｜服用感受｜分享橘袋</text><text class="banner-btn">立即评价</text></view><view class="review-card">＋</view></view>
+  <view class="mine-row" bindtap="onInvite"><text>邀请有礼</text><view><text class="cash-tag">● 得返现</text><text class="arrow">›</text></view></view>
+  <view class="mine-row" bindtap="onBusiness"><text>商务合作</text><text class="arrow">›</text></view>
+  <view class="safe-bottom"></view>
+</view>

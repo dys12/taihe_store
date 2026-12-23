@@ -1,0 +1,11 @@
+/* 与 data/theme.js 保持一致，供页面及隔离组件共用。 */
+page, :host {
+  --brand-primary: #006B5B;
+  --brand-gradient-start: #148573;
+  --brand-gradient-end: #004D40;
+  --brand-soft: #EDF6F2;
+  --brand-soft-strong: #DDEEE6;
+  --brand-disabled: #A7C8BE;
+  --brand-shadow: rgba(0,107,91,0.24);
+  --brand-shadow-strong: rgba(0,107,91,0.34);
+}

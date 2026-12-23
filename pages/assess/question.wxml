@@ -1,0 +1,15 @@
+<view class="question-page" style="--assessment-accent: {{accentColor}};">
+  <assessment-progress value="{{overallProgress}}" can-go-back="{{hasPrevious && !submissionResult && !submitting}}" label="{{progressLabel}}"
+    show-percentage="{{true}}" percentage-text="{{progressText}}"
+    previous-label="{{previousLabel}}" accent-color="{{accentColor}}" bind:previous="onPreviousQuestion" />
+  <view wx:if="{{submissionResult}}" class="submission-receipt">
+    <text class="receipt-check">✓</text>
+    <text class="receipt-title">{{submissionLabels.localTitle}}</text>
+    <text class="receipt-description">{{submissionLabels.localDescription}}</text>
+    <button class="receipt-review" bindtap="onReviewSubmission">{{submissionLabels.reviewLabel}}</button>
+  </view>
+  <assessment-question wx:else question="{{question}}" value="{{answerValue}}" confirm-label="{{confirmLabel}}"
+    selected-count="{{selectedCount}}" notice="{{notice}}" submitting="{{submitting}}"
+    answer-valid="{{answerValid}}"
+    accent-color="{{accentColor}}" bind:choose="onChoice" bind:inputchange="onInputChange" bind:confirm="onConfirm" />
+</view>

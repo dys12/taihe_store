@@ -1,0 +1,15 @@
+<view class="package">
+  <view class="package-copy">
+    <view class="package-top">
+      <text class="package-brand">{{content.brandTitle}}</text>
+      <view wx:if="{{content.dateLines.length}}" class="package-date">
+        <text wx:for="{{content.dateLines}}" wx:key="*this">{{item}}</text>
+      </view>
+    </view>
+    <view class="package-title">
+      <text wx:for="{{content.titleLines}}" wx:key="*this">{{item}}</text>
+    </view>
+    <text class="package-subtitle">{{content.subtitle}}</text>
+  </view>
+  <image wx:if="{{content.image}}" class="package-art" style="height: {{content.artHeight}}rpx;" src="{{content.image}}" mode="aspectFill" aria-label="{{content.imageAlt}}"></image>
+</view>
